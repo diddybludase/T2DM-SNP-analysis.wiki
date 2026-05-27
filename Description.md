@@ -1,0 +1,1 @@
+This is attempt #1 of a computational biology project utilizing open access datasets and a basic workflow. This is a bioinformatics based genomics project, aiming to determine risk factors associated with type 2 diabetes mellitus such as single nucleotide polymorphisms and clinical features.
